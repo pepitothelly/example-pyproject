@@ -1,3 +1,10 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [
+    "setuptools>=74.1.0",
+    "cython>=3",
+]
+
 [project]
 name = "example-pyproject"
 version = "0.0.1"
