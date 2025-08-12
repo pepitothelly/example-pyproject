@@ -5,3 +5,16 @@ license = "MIT"
 license-files = "LICENSE.txt"
 authors = [
    {name = "Maggie May", email = "maggie.may@gmail.com"}
+]
+maintainers = [
+   {name = "Joe Blue", email = "jblue@gmail.com"}
+]
+
+requires-python = ">=3.10"
+dependencies = [
+    "numpy >= 1.25",
+]
+keywords = ["packaging"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+]
